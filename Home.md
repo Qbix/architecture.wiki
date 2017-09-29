@@ -1,1 +1,1 @@
-Here is our Qbix's evolving vision for [Internet 2.0](https://github.com/Qbix/architecture/wiki/Internet-2.0)
+Here is Qbix's evolving vision for [Internet 2.0](https://github.com/Qbix/architecture/wiki/Internet-2.0)
